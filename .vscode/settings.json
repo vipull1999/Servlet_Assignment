@@ -1,0 +1,6 @@
+{
+  "code-runner.executorMap": {
+    "java": "powershell -NoProfile -ExecutionPolicy Bypass -File \"$workspaceRoot\\.vscode\\run-servlet.ps1\""
+  },
+  "code-runner.runInTerminal": true
+}
